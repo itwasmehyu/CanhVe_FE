@@ -60,11 +60,13 @@ export default function Navbar({ site }) {
       <div className="brand-bar">
         <div className="container brand-inner">
           <Link className="brand" to="/">
-            <span className="brand-emblem" aria-hidden="true">
-              <span className="brand-star">★</span>
-            </span>
+            <img
+              className="brand-emblem"
+              src="/Emblem_of_Vietnam_Guard_Command.png"
+              alt=""
+            />
             <span className="brand-copy">
-              <small>NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</small>
+              <small>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</small>
               <strong>{site.name}</strong>
             </span>
           </Link>

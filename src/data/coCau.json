@@ -1,14 +1,35 @@
 {
-  "leader": {
-    "name": "Họ và tên Trưởng đơn vị",
-    "title": "Trưởng đơn vị",
-    "note": "Phụ trách chung, chỉ đạo toàn diện mọi mặt công tác."
-  },
-  "departments": [
-    { "name": "Đội Tổng hợp", "head": "Họ và tên – Đội trưởng", "desc": "Tham mưu, tổng hợp, văn phòng, thi đua khen thưởng." },
-    { "name": "Đội An ninh", "head": "Họ và tên – Đội trưởng", "desc": "Nắm tình hình và bảo đảm an ninh trên địa bàn." },
-    { "name": "Đội Trật tự xã hội", "head": "Họ và tên – Đội trưởng", "desc": "Phòng ngừa, đấu tranh với các vi phạm trật tự xã hội." },
-    { "name": "Đội Hành chính", "head": "Họ và tên – Đội trưởng", "desc": "Giải quyết thủ tục cư trú, căn cước, quản lý hành chính." },
-    { "name": "Đội Giao thông", "head": "Họ và tên – Đội trưởng", "desc": "Bảo đảm trật tự, an toàn giao thông." }
+  "groups": [
+    {
+      "title": "Các phòng",
+      "units": [
+        "Phòng Tham mưu - Tác chiến (Phòng 1)",
+        "Phòng Tổ chức cán bộ (Phòng 2)",
+        "Phòng Công tác chính trị (Phòng 3)",
+        "Phòng Hậu cần (Phòng 4)",
+        "Phòng Bảo vệ các đồng chí lãnh đạo Đảng, nhà nước (Phòng 5)",
+        "Phòng Bảo vệ sự kiện đặc biệt quan trọng và khách quốc tế (Phòng 6)",
+        "Phòng Kỹ thuật bảo vệ (Phòng 7)",
+        "Phòng Bảo vệ trụ sở Trung ương Đảng và Quốc hội (Phòng 8)",
+        "Phòng Cảnh vệ miền Trung (Phòng 9)",
+        "Phòng Cảnh vệ miền Nam (Phòng 180)"
+      ]
+    },
+    {
+      "title": "Ban, trung tâm và cơ quan",
+      "units": [
+        "Ban Quản lý Dự án xây dựng",
+        "Trung tâm Huấn luyện và bồi dưỡng nghiệp vụ Cảnh vệ",
+        "Cơ quan Ủy ban Kiểm tra Đảng ủy"
+      ]
+    },
+    {
+      "title": "Các trung đoàn",
+      "units": [
+        "Trung đoàn 600",
+        "Trung đoàn 375",
+        "Trung đoàn Đặc nhiệm (Trung đoàn 312)"
+      ]
+    }
   ]
 }

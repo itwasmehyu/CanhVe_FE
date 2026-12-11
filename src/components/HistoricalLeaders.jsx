@@ -20,9 +20,9 @@ export default function HistoricalLeaders({ data }) {
   return (
     <section className="historical-leaders">
       <h2 className="history-heading">{data.title}</h2>
-      <h3 className="historical-leaders-role">Tư lệnh</h3>
+      <h3 className="historical-leaders-role">* Tư lệnh</h3>
       <LeaderList items={data.commanders} />
-      <h3 className="historical-leaders-role">Phó Tư lệnh</h3>
+      <h3 className="historical-leaders-role">* Phó Tư lệnh</h3>
       <LeaderList items={data.deputies} />
     </section>
   )
