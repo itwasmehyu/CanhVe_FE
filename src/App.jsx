@@ -101,7 +101,7 @@ function AppRoutes() {
           <Route path="/co-cau" element={<><PageHeader title="Cơ cấu" /><Organization data={coCau} /></>} />
           <Route path="/lich-su-hinh-thanh" element={<><PageHeader title="Lịch sử hình thành" /><History items={lichSu} leaders={lanhDao} /></>} />
           <Route path="/tin-tuc" element={<><PageHeader title="Tin tức" /><News items={tinTuc} /></>} />
-          <Route path="/khen-thuong" element={<><PageHeader title="Khen thưởng" /><Awards items={site.awards} /></>} />
+          <Route path="/thanh-tich" element={<><PageHeader title="Thành tích" /><Awards items={site.awards} /></>} />
           <Route path="/lien-he" element={<><PageHeader title="Liên hệ" /><ContactForm site={site} /></>} />
           <Route path="*" element={<NotFound />} />
         </Routes>
