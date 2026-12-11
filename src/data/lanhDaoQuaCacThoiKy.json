@@ -1,0 +1,28 @@
+{
+  "title": "Lãnh đạo qua các thời kỳ",
+  "commanders": [
+    { "rank": "Thiếu tướng", "name": "Phan Văn Xoàn", "tenure": "đến 1992" },
+    { "rank": "Thiếu tướng", "name": "Lê Văn Kính", "highlight": "red" },
+    { "rank": "Thiếu tướng", "name": "Phạm Quốc Hùng", "tenure": "đến 2006" },
+    { "rank": "Trung tướng", "name": "Vũ Xuân Sinh", "tenure": "từ 2007 – 03/2015"},
+    { "rank": "Trung tướng", "name": "Nguyễn Thanh Hà", "tenure": "từ 03/2015 – 09/2018, nguyên Phó Tổng cục trưởng Tổng cục An ninh"},
+    { "rank": "Thiếu tướng", "name": "Phạm Tiến Cương", "tenure": "từ 09/2018 – 06/2019 (Phó Tư lệnh phụ trách)" },
+    { "rank": "Trung tướng", "name": "Phan Sơn Hà", "tenure": "từ 06/2019 – 06/2020, nguyên Cục trưởng Cục Xử lý tin và hỗ trợ tình báo" },
+    { "rank": "Trung tướng", "name": "Trần Hải Quân", "tenure": "từ 06/2020– 01/2025, nguyên Giám đốc Công an tỉnh Quảng Bình" },
+    { "rank": "Thiếu tướng", "name": "Phạm Thanh Hùng", "tenure": "từ 01/2025 - nay, nguyên Phó Giám đốc Công an Thành phố Hà Nội"}
+  ],
+  "deputies": [
+    { "rank": "Thiếu tướng", "name": "Lương Văn Khang"},
+    { "rank": "Thiếu tướng", "name": "Nguyễn Hữu Quang"},
+    { "rank": "Thiếu tướng", "name": "Trần Văn Trinh"},
+    { "rank": "Thiếu tướng", "name": "Nguyễn Quang Hùng"},
+    { "rank": "Đại tá", "name": "Trần Văn Chấn"},
+    { "rank": "Thiếu tướng", "name": "Lê Huy Động" },
+    { "rank": "Đại tá", "name": "Lê Anh Xô"},
+    { "rank": "Đại tá", "name": "Đào Quang Sử"},
+    { "rank": "Đại tá", "name": "Nguyễn Giao Thiệp"},
+    { "rank": "Thiếu tướng", "name": "Bùi Công Tộ"},
+    { "rank": "Thiếu tướng", "name": "Đặng Trọng Huy"},
+    { "rank": "Đại tá", "name": "Đặng Hồng Đức", "tenure": "đến 06/2020, nguyên Thư ký Chủ tịch nước Trần Đại Quang, hiện là Thứ trưởng Bộ Công an"}
+  ]
+}

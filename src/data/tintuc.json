@@ -1,0 +1,5 @@
+[
+  { "id": 1, "date": "10/12/2026", "tag": "Hoạt động", "title": "Tuần tra, bảo đảm an ninh trật tự dịp cuối năm", "summary": "Nội dung giả định: đơn vị tăng cường lực lượng tuần tra, kiểm soát địa bàn trong cao điểm cuối năm." },
+  { "id": 2, "date": "05/12/2026", "tag": "Tuyên truyền", "title": "Tuyên truyền phòng chống lừa đảo qua mạng", "summary": "Nội dung giả định: tổ chức buổi tuyên truyền, hướng dẫn người dân nhận biết các hình thức lừa đảo phổ biến." },
+  { "id": 3, "date": "28/11/2026", "tag": "Phục vụ nhân dân", "title": "Hướng dẫn thủ tục hành chính tại cơ sở", "summary": "Nội dung giả định: cán bộ trực tiếp hướng dẫn người dân hoàn thiện hồ sơ cư trú và căn cước." }
+]

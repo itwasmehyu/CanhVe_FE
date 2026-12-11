@@ -1,0 +1,14 @@
+{
+  "leader": {
+    "name": "Họ và tên Trưởng đơn vị",
+    "title": "Trưởng đơn vị",
+    "note": "Phụ trách chung, chỉ đạo toàn diện mọi mặt công tác."
+  },
+  "departments": [
+    { "name": "Đội Tổng hợp", "head": "Họ và tên – Đội trưởng", "desc": "Tham mưu, tổng hợp, văn phòng, thi đua khen thưởng." },
+    { "name": "Đội An ninh", "head": "Họ và tên – Đội trưởng", "desc": "Nắm tình hình và bảo đảm an ninh trên địa bàn." },
+    { "name": "Đội Trật tự xã hội", "head": "Họ và tên – Đội trưởng", "desc": "Phòng ngừa, đấu tranh với các vi phạm trật tự xã hội." },
+    { "name": "Đội Hành chính", "head": "Họ và tên – Đội trưởng", "desc": "Giải quyết thủ tục cư trú, căn cước, quản lý hành chính." },
+    { "name": "Đội Giao thông", "head": "Họ và tên – Đội trưởng", "desc": "Bảo đảm trật tự, an toàn giao thông." }
+  ]
+}

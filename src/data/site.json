@@ -1,0 +1,41 @@
+{
+  "name": "Bộ Tư lệnh Cảnh vệ",
+  "shortName": "ABC",
+  "slogan": "Bảo vệ an ninh Tổ quốc",
+  "location": "Hà Nội",
+  "temperature": "18.5°C",
+  "intro": [
+    "Bộ Tư lệnh Cảnh vệ (K01) trực thuộc Bộ Công an Việt Nam là cơ quan bảo vệ lãnh đạo cấp cao của Đảng và Nhà nước Việt Nam; bảo vệ các nguyên thủ, khách quốc tế đến thăm và làm việc tại Việt Nam; bảo vệ các khu vực trọng yếu, các sự kiện đặc biệt quan trọng của Đảng, Nhà nước Việt Nam.",
+    "Đơn vị phụ trách bảo đảm an ninh, trật tự trên địa bàn, tiếp nhận và giải quyết nhu cầu của người dân, phối hợp chặt chẽ với chính quyền và các đoàn thể địa phương."
+  ],
+  "founded": "1953",
+  "address": "Số 16, phố Trấn Vũ, quận Ba Đình, thành phố Hà Nội, Việt Nam",
+  "phone": "0123 456 789",
+  "hotline": "0123 456 789",
+  "email": "lienhe@botulenhcanhve.example",
+  "hours": "Thứ Hai – Thứ Sáu: 7h30 – 16h30",
+  "stats": [
+    { "value": "120+", "label": "Cán bộ, chiến sĩ" },
+    { "value": "20", "label": "Năm xây dựng và phát triển" },
+    { "value": "1.500+", "label": "Vụ việc đã tiếp nhận, xử lý" },
+    { "value": "15", "label": "Danh hiệu thi đua, khen thưởng" }
+  ],
+  "functions": [
+    { "icon": "🛡️", "title": "Giữ gìn an ninh, trật tự", "desc": "Tuần tra, kiểm soát, bảo đảm an toàn xã hội trên địa bàn phụ trách." },
+    { "icon": "🔍", "title": "Phòng, chống tội phạm", "desc": "Nắm tình hình, phòng ngừa và đấu tranh với các hành vi vi phạm pháp luật." },
+    { "icon": "📋", "title": "Quản lý hành chính", "desc": "Thực hiện các thủ tục về cư trú, căn cước và quản lý hành chính theo quy định." },
+    { "icon": "🚦", "title": "Trật tự, an toàn giao thông", "desc": "Hướng dẫn, tuyên truyền và xử lý vi phạm để giảm tai nạn giao thông." },
+    { "icon": "🤝", "title": "Phối hợp với nhân dân", "desc": "Xây dựng phong trào toàn dân bảo vệ an ninh Tổ quốc tại cơ sở." },
+    { "icon": "💬", "title": "Hỗ trợ, tiếp dân", "desc": "Tiếp nhận phản ánh, kiến nghị và hướng dẫn người dân giải quyết công việc." }
+  ],
+  "awards": [
+    "Huân chương Sao Vàng năm 2003",
+    "Huân chương Hồ Chí Minh (4 lần)",
+    "Huân chương Quân công hạng Nhất (4 lần)",
+    "Huân chương Quân công hạng Nhì (3 lần)",
+    "Huân chương Quân công hạng Ba (3 lần)",
+    "Huân chương Lao động hạng Hai",
+    "Danh hiệu Anh hùng Lực lượng vũ trang nhân dân (năm 2008, ?, 2023)",
+    "Huân chương Bảo vệ Tổ quốc hạng Ba (năm 2018)"
+  ]
+}
