@@ -5,9 +5,9 @@ const links = [
   ['Giới thiệu', '/gioi-thieu'],
   ['Nhiệm vụ', '/nhiem-vu'],
   ['Cơ cấu', '/co-cau'],
-  ['Lịch sử hình thành', '/lich-su-hinh-thanh'],
+  ['Thành tích', '/thanh-tich'],
   ['Tin tức', '/tin-tuc'],
-  ['Khen thưởng', '/khen-thuong'],
+  ['Dịch vụ', '/dich-vu'],
 ]
 
 export default function Navbar({ site }) {
@@ -62,7 +62,7 @@ export default function Navbar({ site }) {
           <Link className="brand" to="/">
             <img
               className="brand-emblem"
-              src="/Emblem_of_Vietnam_Guard_Command.png"
+              src={`${import.meta.env.BASE_URL}Emblem_of_Vietnam_Guard_Command.png`}
               alt=""
             />
             <span className="brand-copy">
